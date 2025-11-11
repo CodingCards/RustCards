@@ -9,10 +9,6 @@ fn main() {
 }
 ```
 
-Expected output:
-```
-x = 5
-y = 15
-```
+ 
 
  

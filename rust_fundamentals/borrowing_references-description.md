@@ -1,6 +1,6 @@
 # Borrowing and references
 
-Write two functions that show borrowing: one reads a string via `&String` and returns its length; the other takes `&mut String` and appends `" world"`. Test both from `main()`.
+Write two functions that show borrowing: one reads a string via `&String` and returns its length; the other takes `&mut String` and appends `" world"`. Call both from `main()` so the code compiles.
 
 Starter code:
 ```rust
@@ -10,8 +10,4 @@ fn main() {
 }
 ```
 
-Expected output:
-```
-Length: 5
-After append: hello world
-```
+ 

@@ -11,8 +11,4 @@ fn main() {
 }
 ```
 
-Expected output:
-```
-Largest number: 100
-Largest char: y
-```
+ 

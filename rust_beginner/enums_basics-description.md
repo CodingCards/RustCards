@@ -1,6 +1,6 @@
 # Enums basics
 
-Define a `TrafficLight` enum (`Red`, `Yellow`, `Green`) and write a function that returns its duration in seconds. Create a green light and print its duration.
+Define a `TrafficLight` enum (`Red`, `Yellow`, `Green`) and write a function that returns its duration in seconds. Create a green light and get its duration.
 
 Starter code:
 ```rust
@@ -9,7 +9,4 @@ fn main() {
 }
 ```
 
-Expected output:
-```
-Duration: 90 seconds
-```
+ 
